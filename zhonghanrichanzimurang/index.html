@@ -1,0 +1,866 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>中韩日产字幕_中韩双语字幕制作_日产影视字幕翻译</title>
+<meta name="description" content="中韩日产字幕工作室专注中韩双语字幕制作与影视字幕翻译，提供日韩剧集、影片、短剧字幕校对、时间轴与成品打包服务，专业字幕组团队全流程出品。">
+<meta name="keywords" content="中韩日产字幕,中韩双语字幕,字幕制作,字幕翻译,时间轴校对">
+<meta name="author" content="中韩日产字幕">
+<link rel="canonical" href="https://www.example.com/">
+<meta property="og:title" content="中韩日产字幕_中韩双语字幕制作_日产影视字幕翻译">
+<meta property="og:description" content="中韩日产字幕工作室专注中韩双语字幕制作与影视字幕翻译，日韩剧集与影片字幕校对、时间轴、成品打包一站式服务。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f5f8b;
+  --brand-2:#2f8fb8;
+  --accent:#d8632a;
+  --ink:#1d2a33;
+  --ink-2:#4a5a66;
+  --line:#d7e2ea;
+  --bg:#f4f8fb;
+  --card:#ffffff;
+  --ok:#2c8a5f;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(31,95,139,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover{text-decoration:underline;}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;}
+h1{font-size:clamp(1.5rem,3.4vw,2.4rem);}
+h2{font-size:clamp(1.25rem,2.4vw,1.75rem);}
+h3{font-size:1.08rem;}
+p{margin:0 0 1em;}
+.container{width:min(1140px,92vw);margin:0 auto;}
+.skip{position:absolute;left:-9999px;}
+.skip:focus{left:8px;top:8px;background:#fff;padding:8px 14px;border-radius:8px;z-index:99;}
+
+/* 顶栏 */
+.topbar{background:var(--brand);color:#eaf3f9;font-size:.85rem;}
+.topbar .container{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:7px 0;}
+.topbar span{opacity:.92;}
+
+/* 导航 */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.96);
+  border-bottom:1px solid var(--line);
+  backdrop-filter:blur(6px);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;padding:10px 0;gap:14px;}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.15rem;color:var(--brand);letter-spacing:.5px;}
+.logo .mark{width:36px;height:36px;border-radius:10px;background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;display:grid;place-items:center;font-size:.95rem;}
+nav.main ul{display:flex;list-style:none;margin:0;padding:0;gap:6px;flex-wrap:wrap;}
+nav.main a{
+  display:block;padding:8px 12px;border-radius:9px;color:var(--ink-2);font-size:.94rem;
+}
+nav.main a:hover,nav.main a:focus-visible{background:#e8f2f8;color:var(--brand);text-decoration:none;}
+nav.main a.active{background:var(--brand);color:#fff;}
+.nav-tools{display:flex;align-items:center;gap:8px;}
+.search-box{display:flex;align-items:center;border:1px solid var(--line);border-radius:999px;overflow:hidden;background:#fff;}
+.search-box input{border:0;outline:0;padding:8px 12px;width:150px;font-size:.9rem;background:transparent;color:var(--ink);}
+.search-box button{border:0;background:var(--brand);color:#fff;padding:8px 14px;cursor:pointer;font-size:.9rem;}
+.search-box button:hover{background:var(--brand-2);}
+.burger{display:none;background:#fff;border:1px solid var(--line);border-radius:10px;padding:8px 12px;font-size:1.1rem;cursor:pointer;color:var(--brand);}
+.btn{display:inline-block;padding:10px 20px;border-radius:999px;background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:.95rem;font-weight:600;transition:.2s;}
+.btn:hover{background:var(--brand-2);text-decoration:none;}
+.btn.ghost{background:transparent;color:var(--brand);border:1.5px solid var(--brand);}
+.btn.ghost:hover{background:#e8f2f8;}
+.btn.accent{background:var(--accent);}
+.btn.accent:hover{background:#bf5422;}
+
+/* Hero */
+.hero{
+  background:linear-gradient(160deg,#123f5e 0%,#1f5f8b 48%,#2f8fb8 100%);
+  color:#eef6fb;
+  padding:clamp(40px,7vw,80px) 0;
+  position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-120px;bottom:-140px;width:420px;height:420px;border-radius:50%;
+  background:radial-gradient(circle,rgba(255,255,255,.16),transparent 70%);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:36px;align-items:center;}
+.hero h1{color:#fff;}
+.hero p.lead{color:#cfe6f3;font-size:1.02rem;max-width:34em;}
+.hero .pill{display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);padding:4px 14px;border-radius:999px;font-size:.82rem;margin-bottom:14px;letter-spacing:.5px;}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:20px;}
+.hero-actions .btn.ghost{color:#fff;border-color:rgba(255,255,255,.6);}
+.hero-actions .btn.ghost:hover{background:rgba(255,255,255,.14);}
+.hero-figure{
+  border-radius:18px;overflow:hidden;box-shadow:0 18px 40px rgba(0,0,0,.28);
+  border:1px solid rgba(255,255,255,.2);
+}
+.hero-stats{display:flex;gap:26px;flex-wrap:wrap;margin-top:26px;}
+.hero-stats b{display:block;font-size:1.5rem;color:#fff;}
+.hero-stats span{font-size:.85rem;color:#c3ddec;}
+
+/* 通用区块 */
+section{padding:clamp(38px,5.5vw,66px) 0;}
+.sec-head{max-width:720px;margin-bottom:26px;}
+.sec-head .eyebrow{color:var(--accent);font-weight:700;font-size:.85rem;letter-spacing:2px;}
+.sec-head p{color:var(--ink-2);margin-bottom:0;}
+.bg-white{background:#fff;}
+
+/* 服务卡片 */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:22px;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bcd8e8;}
+.card h3{color:var(--brand);margin-bottom:.5em;}
+.card p{color:var(--ink-2);font-size:.94rem;margin-bottom:.6em;}
+.card .num{font-size:.78rem;font-weight:700;color:var(--accent);letter-spacing:1px;}
+.card img{border-radius:10px;margin-bottom:14px;aspect-ratio:16/9;object-fit:cover;width:100%;}
+
+/* 标签筛选 */
+.tags{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:20px;}
+.tag{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:7px 16px;border-radius:999px;cursor:pointer;font-size:.9rem;transition:.18s;
+}
+.tag:hover{border-color:var(--brand-2);color:var(--brand);}
+.tag.active{background:var(--brand);color:#fff;border-color:var(--brand);}
+
+/* 作品列表 */
+.work-list{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;}
+.work{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s;
+}
+.work:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+.work img{aspect-ratio:16/9;object-fit:cover;width:100%;}
+.work .body{padding:16px 18px 18px;flex:1;display:flex;flex-direction:column;}
+.work h3{font-size:1.02rem;margin-bottom:.35em;}
+.work .meta{font-size:.82rem;color:#6d7f8b;margin-bottom:.6em;}
+.work p{font-size:.9rem;color:var(--ink-2);flex:1;}
+.work .foot{display:flex;justify-content:space-between;align-items:center;margin-top:10px;font-size:.85rem;color:#6d7f8b;gap:10px;}
+.work .tagline{background:#eaf3f9;color:var(--brand);padding:2px 10px;border-radius:999px;font-size:.76rem;}
+.work .like{cursor:pointer;background:none;border:0;color:#8a9aa5;font-size:.85rem;display:flex;align-items:center;gap:5px;padding:4px 8px;border-radius:8px;}
+.work .like:hover{background:#eef5f9;}
+.work .like.liked{color:var(--accent);font-weight:700;}
+
+/* 流程 */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;counter-reset:s;}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:20px;position:relative;}
+.step::before{
+  counter-increment:s;content:counter(s,decimal-leading-zero);
+  font-weight:800;color:var(--brand-2);font-size:1.1rem;display:block;margin-bottom:8px;
+}
+.step h3{font-size:1rem;}
+.step p{font-size:.9rem;color:var(--ink-2);margin:0;}
+
+/* 文章/资讯 */
+.news-list{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;}
+.news{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:20px;display:flex;gap:16px;}
+.news .date{flex:0 0 62px;text-align:center;background:#eaf3f9;border-radius:10px;padding:8px 4px;color:var(--brand);font-weight:700;height:fit-content;}
+.news .date span{display:block;font-size:.72rem;color:#6d7f8b;font-weight:500;}
+.news h3{font-size:1rem;margin-bottom:.3em;}
+.news p{font-size:.9rem;color:var(--ink-2);margin:0;}
+.news a.more{font-size:.85rem;display:inline-block;margin-top:6px;}
+
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:12px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:16px 20px;font-size:.98rem;
+  font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:12px;align-items:center;
+}
+.faq-q:hover{background:#f3f9fc;}
+.faq-q .sign{color:var(--brand-2);font-size:1.2rem;transition:transform .2s;flex:0 0 auto;}
+.faq-item.open .sign{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 20px;}
+.faq-item.open .faq-a{max-height:420px;padding-bottom:16px;}
+.faq-a p{color:var(--ink-2);font-size:.92rem;margin:0;}
+
+/* 侧栏/博主 */
+.author-box{display:flex;gap:18px;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px;align-items:center;}
+.author-box img{width:88px;height:88px;border-radius:50%;object-fit:cover;flex:0 0 auto;}
+.author-box h3{margin-bottom:.3em;}
+.author-box p{font-size:.9rem;color:var(--ink-2);margin:0;}
+
+/* 订阅 */
+.cta{
+  background:linear-gradient(135deg,#1a4f74,#2f8fb8);color:#fff;border-radius:20px;
+  padding:clamp(28px,4vw,48px);display:grid;grid-template-columns:1.2fr .8fr;gap:24px;align-items:center;
+}
+.cta h2{color:#fff;}
+.cta p{color:#d3e8f4;margin-bottom:0;}
+.cta form{display:flex;gap:10px;flex-wrap:wrap;}
+.cta input{
+  flex:1;min-width:180px;padding:12px 16px;border-radius:999px;border:0;outline:0;font-size:.95rem;
+}
+.form-note{font-size:.82rem;color:#bfdcec;width:100%;margin-top:4px;min-height:1.2em;}
+
+/* 页脚 */
+footer.site{background:#12374f;color:#c7dbe7;padding:46px 0 24px;margin-top:0;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:26px;}
+footer.site h4{color:#fff;font-size:.98rem;margin:0 0 .8em;}
+footer.site ul{list-style:none;margin:0;padding:0;}
+footer.site li{margin-bottom:.5em;font-size:.9rem;}
+footer.site a{color:#c7dbe7;}
+footer.site a:hover{color:#fff;}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.13);margin-top:32px;padding-top:18px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:.82rem;color:#9fbccd;}
+
+/* 回到顶部 */
+.to-top{
+  position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--accent);}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+  background:#12374f;color:#fff;padding:11px 22px;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.25s;z-index:80;box-shadow:0 8px 24px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* 弹窗 */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(18,55,79,.55);display:none;place-items:center;z-index:90;padding:20px;
+}
+.modal-mask.show{display:grid;}
+.modal{
+  background:#fff;border-radius:16px;max-width:460px;width:100%;padding:26px;position:relative;
+  box-shadow:0 20px 50px rgba(0,0,0,.3);
+}
+.modal h3{color:var(--brand);}
+.modal p{font-size:.92rem;color:var(--ink-2);}
+.modal .close{position:absolute;right:14px;top:12px;background:none;border:0;font-size:1.3rem;cursor:pointer;color:#7a8b96;}
+.modal textarea{width:100%;min-height:90px;border:1px solid var(--line);border-radius:10px;padding:10px;font-family:inherit;font-size:.92rem;resize:vertical;}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .grid-3,.work-list,.steps{grid-template-columns:repeat(2,1fr);}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+  .cta{grid-template-columns:1fr;}
+}
+@media (max-width:768px){
+  .burger{display:block;}
+  nav.main{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);padding:10px 4vw 16px;box-shadow:0 12px 24px rgba(31,95,139,.12);
+  }
+  nav.main.open{display:block;}
+  nav.main ul{flex-direction:column;}
+  nav.main a{padding:11px 14px;}
+  .search-box input{width:110px;}
+  .grid-3,.grid-2,.work-list,.steps,.news-list{grid-template-columns:1fr;}
+  .hero-stats{gap:18px;}
+  .author-box{flex-direction:column;text-align:center;}
+  .foot-grid{grid-template-columns:1fr;}
+  .news{flex-direction:column;}
+  .news .date{flex:0 0 auto;width:64px;}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"中韩日产字幕",
+  "alternateName":"中韩日产字幕工作室",
+  "url":"https://www.example.com/",
+  "description":"中韩日产字幕工作室专注中韩双语字幕制作、字幕翻译、时间轴校对与成品打包，服务日韩剧集、影片与短剧字幕需求。",
+  "foundingDate":"2016-04-18",
+  "areaServed":"CN",
+  "knowsAbout":["中韩双语字幕","字幕翻译","时间轴校对","字幕压制","影视字幕制作"],
+  "sameAs":["https://www.example.com/"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"中韩日产字幕",
+  "url":"https://www.example.com/",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.example.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<div class="topbar">
+  <div class="container">
+    <span>中韩日产字幕 · 中韩双语字幕制作与影视字幕翻译工作室</span>
+    <span>2026年12月3日 · 稿件接收中</span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="container nav-wrap">
+    <a class="logo" href="#main"><span class="mark">字</span>中韩日产字幕</a>
+    <nav class="main" id="navMain" aria-label="主导航">
+      <ul>
+        <li><a href="#services" class="active">字幕服务</a></li>
+        <li><a href="#works">成品案例</a></li>
+        <li><a href="#process">制作流程</a></li>
+        <li><a href="#insight">字幕观察</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#about">关于我们</a></li>
+        <li><a href="#contact">合作入口</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <div class="search-box">
+        <input type="search" id="searchInput" placeholder="搜索案例" aria-label="搜索字幕案例">
+        <button type="button" id="searchBtn">搜索</button>
+      </div>
+      <button class="burger" id="burger" aria-label="展开导航" aria-expanded="false">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <span class="pill">中韩双语 · 精校时间轴 · 全流程出品</span>
+        <h1 id="heroTitle">中韩日产字幕：让每一句中韩对白都准时到位</h1>
+        <p class="lead">中韩日产字幕是一支专注中韩双语字幕制作的工作室。从韩剧、韩影到日系影片与短剧内容，我们把翻译、时间轴、校对与压制整合成一条稳定的生产链，让中韩字幕在画面里自然、准确、好读。</p>
+        <div class="hero-actions">
+          <a class="btn accent" href="#contact">提交字幕需求</a>
+          <a class="btn ghost" href="#works">查看成品案例</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>1,280+</b><span>累计中韩字幕成品</span></div>
+          <div><b>72h</b><span>常规剧集交付周期</span></div>
+          <div><b>9年</b><span>中韩双语字幕经验</span></div>
+        </div>
+      </div>
+      <div class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70" alt="中韩日产字幕工作室的字幕校对工作场景，屏幕上显示中韩双语字幕时间轴" loading="lazy" width="900" height="560">
+      </div>
+    </div>
+  </section>
+
+  <section id="services" class="bg-white" aria-labelledby="srvTitle">
+    <div class="container">
+      <div class="sec-head">
+        <div class="eyebrow">SERVICES</div>
+        <h2 id="srvTitle">中韩日产字幕的四类核心服务</h2>
+        <p>我们把中韩双语字幕拆成可交付的模块：翻译、时间轴、校对与成片。无论是一集四十五分钟的剧集，还是一分钟竖屏短剧，都能按模块组合下单，避免资源浪费。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="num">01 / 双语翻译</span>
+          <h3>中韩双语字幕翻译</h3>
+          <p>由熟悉韩语语境与中文表达习惯的译员完成初翻，保留敬语层级、语气词与人物性格差异，让中韩双语字幕不只是字面转换。</p>
+          <p>适合韩剧、韩影、韩综切片及访谈类内容，支持口语化与书面化两种风格。</p>
+        </article>
+        <article class="card">
+          <span class="num">02 / 时间轴</span>
+          <h3>时间轴制作与精校</h3>
+          <p>逐句对轨、断句重排、语速适配与长短句平衡，让中韩字幕在快节奏对白中也能读完。对白重叠与画面切换处做人工复核。</p>
+          <p>支持 SRT、ASS、VTT 等常见字幕格式，可保留原样式或按平台规范重排。</p>
+        </article>
+        <article class="card">
+          <span class="num">03 / 校对</span>
+          <h3>中韩字幕审校与术语统一</h3>
+          <p>二审环节负责人名、地名、专有名词与剧集设定的一致性，避免同一角色在不同集数出现不同译名，保证中韩双语字幕连贯。</p>
+          <p>可建立项目术语表，长期剧集按角色档案持续维护。</p>
+        </article>
+        <article class="card">
+          <span class="num">04 / 压制</span>
+          <h3>字幕压制与成品打包</h3>
+          <p>按发布平台要求完成硬字幕压制或软字幕封装，字幕位置避开画面关键信息，字号与描边在手机端同样清晰。</p>
+          <p>成片可输出竖屏与横屏两版，附带字幕源文件便于二次修改。</p>
+        </article>
+        <article class="card">
+          <span class="num">05 / 短剧</span>
+          <h3>竖屏短剧中韩字幕</h3>
+          <p>针对竖屏短剧的节奏，中韩日产字幕采用更短的行长与更高的字号，保证一屏之内读完一句，避免字幕挡住人物表情。</p>
+          <p>支持连续剧集批量化排期，按周稳定交付。</p>
+        </article>
+        <article class="card">
+          <span class="num">06 / 应急</span>
+          <h3>加急中韩字幕排期</h3>
+          <p>遇到临时上线的影片或预告片，可启用加急通道：译员与轴员并行作业，压缩等待环节。</p>
+          <p>加急不省略校环节，仍保留至少一次人工通读，确保中韩双语字幕可用。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="works" aria-labelledby="worksTitle">
+    <div class="container">
+      <div class="sec-head">
+        <div class="eyebrow">PORTFOLIO</div>
+        <h2 id="worksTitle">中韩日产字幕近期成品案例</h2>
+        <p>以下为中韩日产字幕近一年参与制作的部分中韩双语字幕项目，涵盖都市剧、悬疑片、纪录片与竖屏短剧。可按类型筛选查看，点击爱心可收藏关注。</p>
+      </div>
+      <div class="tags" id="tagFilter" role="group" aria-label="案例类型筛选">
+        <button class="tag active" data-type="all">全部</button>
+        <button class="tag" data-type="剧集">剧集</button>
+        <button class="tag" data-type="电影">电影</button>
+        <button class="tag" data-type="短剧">短剧</button>
+        <button class="tag" data-type="纪录片">纪录片</button>
+      </div>
+      <div class="work-list" id="workList">
+        <article class="work" data-type="剧集" data-title="首尔夜航中韩双语字幕">
+          <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=700&q=70" alt="都市剧首尔夜航的中韩双语字幕制作成品截图" loading="lazy" width="700" height="394">
+          <div class="body">
+            <h3>《首尔夜航》都市剧</h3>
+            <div class="meta">16集 · 中韩双语字幕 · 2026年秋季</div>
+            <p>以深夜电台为背景的都市群像剧，人物对白密集、语速偏快。中韩日产字幕为全剧建立角色语气档案，敬语与半语切换处逐句标注。</p>
+            <div class="foot"><span class="tagline">剧集</span><button class="like" type="button" aria-pressed="false">♥ <span>128</span></button></div>
+          </div>
+        </article>
+        <article class="work" data-type="电影" data-title="雾港疑云中韩字幕">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=700&q=70" alt="悬疑影片雾港疑云的中韩双语字幕时间轴校对画面" loading="lazy" width="700" height="394">
+          <div class="body">
+            <h3>《雾港疑云》悬疑片</h3>
+            <div class="meta">长片 · 中韩双语字幕 · 2026年夏季</div>
+            <p>多线叙事的悬疑长片，台词信息量大。中韩日产字幕在时间轴上为关键线索句留出阅读余量，避免字幕一闪而过影响理解。</p>
+            <div class="foot"><span class="tagline">电影</span><button class="like" type="button" aria-pressed="false">♥ <span>96</span></button></div>
+          </div>
+        </article>
+        <article class="work" data-type="短剧" data-title="便利店恋人中韩字幕">
+          <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=700&q=70" alt="竖屏短剧便利店恋人的中韩双语字幕竖版排版示例" loading="lazy" width="700" height="394">
+          <div class="body">
+            <h3>《便利店恋人》竖屏短剧</h3>
+            <div class="meta">40集 · 中韩双语字幕 · 2026年秋季</div>
+            <p>单集两分钟的竖屏短剧，中韩日产字幕采用短句拆行与高对比描边，保证手机小屏可读，同时避开人物面部与商品信息。</p>
+            <div class="foot"><span class="tagline">短剧</span><button class="like" type="button" aria-pressed="false">♥ <span>214</span></button></div>
+          </div>
+        </article>
+        <article class="work" data-type="纪录片" data-title="山与海中韩字幕">
+          <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=700&q=70" alt="自然纪录片山与海的中韩双语字幕旁白排版截图" loading="lazy" width="700" height="394">
+          <div class="body">
+            <h3>《山与海》自然纪录片</h3>
+            <div class="meta">6集 · 中韩双语字幕 · 2026年春季</div>
+            <p>旁白体量大、术语多。中韩日产字幕为生态与地理名词建立术语表，旁白字幕采用更舒缓的换行节奏，与画面呼吸同步。</p>
+            <div class="foot"><span class="tagline">纪录片</span><button class="like" type="button" aria-pressed="false">♥ <span>67</span></button></div>
+          </div>
+        </article>
+        <article class="work" data-type="剧集" data-title="合租时代中韩字幕">
+          <img src="https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=700&q=70" alt="都市合租题材剧集合租时代的中韩双语字幕成品画面" loading="lazy" width="700" height="394">
+          <div class="body">
+            <h3>《合租时代》生活剧</h3>
+            <div class="meta">12集 · 中韩双语字幕 · 2026年夏季</div>
+            <p>轻喜剧生活流，口语与网络用语较多。中韩日产字幕在处理俚语时优先保留情绪而非逐字直译，让中韩双语字幕读起来更像日常说话。</p>
+            <div class="foot"><span class="tagline">剧集</span><button class="like" type="button" aria-pressed="false">♥ <span>155</span></button></div>
+          </div>
+        </article>
+        <article class="work" data-type="电影" data-title="慢速列车中韩字幕">
+          <img src="https://images.unsplash.com/photo-1474487548417-781cb71495f3?auto=format&fit=crop&w=700&q=70" alt="公路电影慢速列车的中韩双语字幕长句断行处理示例" loading="lazy" width="700" height="394">
+          <div class="body">
+            <h3>《慢速列车》公路片</h3>
+            <div class="meta">长片 · 中韩双语字幕 · 2026年春季</div>
+            <p>大量留白与长镜头，对白稀疏但含义含蓄。中韩日产字幕在时间轴上调慢字幕停留，给观众留出体会画面的时间。</p>
+            <div class="foot"><span class="tagline">电影</span><button class="like" type="button" aria-pressed="false">♥ <span>83</span></button></div>
+          </div>
+        </article>
+      </div>
+      <p id="noResult" style="display:none;margin-top:18px;color:#6d7f8b;">没有找到匹配的案例，换个关键词试试，或直接提交你的中韩字幕需求。</p>
+    </div>
+  </section>
+
+  <section id="process" class="bg-white" aria-labelledby="procTitle">
+    <div class="container">
+      <div class="sec-head">
+        <div class="eyebrow">WORKFLOW</div>
+        <h2 id="procTitle">从素材到成片：中韩字幕的四步流程</h2>
+        <p>中韩日产字幕把制作拆成四步，每一步都有明确交付物，方便项目方随时确认进度。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>需求确认</h3>
+          <p>确认片长、语言方向、字幕格式、发布平台与交付时间，建立项目术语表与角色档案。</p>
+        </div>
+        <div class="step">
+          <h3>翻译与初轴</h3>
+          <p>译员完成中韩双语初稿，轴员同步对轨。长句拆行与标点统一在此阶段完成。</p>
+        </div>
+        <div class="step">
+          <h3>人工审校</h3>
+          <p>二审逐句通读，核对术语、敬语与时间轴，重点检查快语速段落的可读性。</p>
+        </div>
+        <div class="step">
+          <h3>压制交付</h3>
+          <p>按平台规范压制或封装，输出成片与字幕源文件，附带术语表与修改记录。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="insight" aria-labelledby="insTitle">
+    <div class="container">
+      <div class="sec-head">
+        <div class="eyebrow">INSIGHTS</div>
+        <h2 id="insTitle">中韩字幕制作的观察与解析</h2>
+        <p>长期做中韩双语字幕，我们积累了一些关于表达、节奏与可读性的经验，整理成短文与项目方、同行分享。</p>
+      </div>
+      <div class="news-list">
+        <article class="news">
+          <div class="date">12<span>2026.03</span></div>
+          <div>
+            <h3>敬语层级，是中韩字幕最容易失真的地方</h3>
+            <p>韩语中同一句问候因敬语层级不同，亲疏关系也随之改变。中韩双语字幕如果统一译成礼貌句式，人物关系就会被抹平。我们的做法是给每个角色建立语气标签，在关键对话处保留差异。</p>
+            <a class="more" href="#faq">阅读相关问答 →</a>
+          </div>
+        </article>
+        <article class="news">
+          <div class="date">28<span>2026.05</span></div>
+          <div>
+            <h3>快语速对白的时间轴，不能只靠自动对齐</h3>
+            <p>综艺与生活剧的抢话段很多，自动对齐容易把两句台词压在同一时间段。中韩日产字幕在快语速段落坚持人工复核，必要时缩短单行字数，保证一句话读完再切下一句。</p>
+            <a class="more" href="#works">查看生活剧案例 →</a>
+          </div>
+        </article>
+        <article class="news">
+          <div class="date">09<span>2026.08</span></div>
+          <div>
+            <h3>竖屏短剧字幕，字号与位置比译文更影响观感</h3>
+            <p>竖屏画面留白少，中韩字幕若放在画面下三分之一，很容易挡住人物手部动作。中韩日产字幕习惯先确定安全区，再反推每行字数，让译文与排版同时成立。</p>
+            <a class="more" href="#works">查看竖屏案例 →</a>
+          </div>
+        </article>
+        <article class="news">
+          <div class="date">21<span>2026.10</span></div>
+          <div>
+            <h3>术语表不是形式，是长期剧集的一致性命脉</h3>
+            <p>同一部剧跨越数月制作，译员可能更换。中韩日产字幕用术语表固定人名、机构名与专有设定，二审逐条比对，避免观众在不同集数里看到不同称呼。</p>
+            <a class="more" href="#process">了解审校流程 →</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="bg-white" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="sec-head">
+        <div class="eyebrow">FAQ</div>
+        <h2 id="faqTitle">中韩日产字幕常见问题</h2>
+        <p>关于中韩双语字幕制作、交付周期与格式要求，先看这里；没有覆盖到的问题，可以通过合作入口提交。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button">中韩日产字幕支持哪些视频格式？<span class="sign">＋</span></button>
+          <div class="faq-a"><p>常见格式均可处理，包括 MP4、MOV、MKV 等容器。字幕交付支持 SRT、ASS、VTT，亦可按平台要求输出硬字幕成片或软字幕封装文件。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">一集四十五分钟的剧集，中韩字幕多久能交付？<span class="sign">＋</span></button>
+          <div class="faq-a"><p>常规排期为收到素材后七十二小时内交付初稿，审校版在一到两个工作日内完成。若项目已建立术语表与角色档案，后续集数会更快。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">可以只做时间轴，不做翻译吗？<span class="sign">＋</span></button>
+          <div class="faq-a"><p>可以。中韩日产字幕接受模块化合作，已有译稿的项目可单独委托对轨、审校或压制。我们会先检查现有字幕的断句与标点是否适配合成，再开始对轴。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">中韩双语字幕和单语字幕能同时出吗？<span class="sign">＋</span></button>
+          <div class="faq-a"><p>可以同项目输出。双语字幕通常采用上下两行排版，我们会按画面比例调整字号与行距，确保在手机与电视两端都不显拥挤。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">竖屏短剧的字幕有什么特别处理？<span class="sign">＋</span></button>
+          <div class="faq-a"><p>竖屏画面横向空间有限，中韩日产字幕会缩短单行字数、提高字号并预设安全区，避免字幕压住人物面部或关键道具；同时控制每屏停留时长，适配快速滑动观看。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="container">
+      <div class="sec-head">
+        <div class="eyebrow">ABOUT</div>
+        <h2 id="aboutTitle">关于中韩日产字幕</h2>
+        <p>一支以中韩双语字幕为长期方向的小团队，把稳定交付看得比规模更重要。</p>
+      </div>
+      <div class="grid-2" style="align-items:start;">
+        <div class="author-box">
+          <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=200&q=70" alt="中韩日产字幕主理人林知夏的工作照" loading="lazy" width="200" height="200">
+          <div>
+            <h3>主理人 · 林知夏</h3>
+            <p>韩语专业出身，做过八年影视字幕。她负责中韩日产字幕的审校标准与译员培训，坚持每部剧至少通读两遍再交付。</p>
+          </div>
+        </div>
+        <div class="card">
+          <h3>我们相信的三件事</h3>
+          <p>第一，字幕是给人读的，可读性优先于字面忠实；第二，术语一致比华丽译法更能建立信任；第三，稳定排期本身就是专业能力的一部分。</p>
+          <p>中韩日产字幕从 2016 年开始接单，服务对象包括影视制作方、内容平台与个人创作者。我们不做夸大的承诺，只把每一句台词放在合适的时间与位置。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contactTitle">
+    <div class="container">
+      <div class="cta">
+        <div>
+          <h2 id="contactTitle">把下一部中韩字幕项目交给我们</h2>
+          <p>留下你的片长、语言方向与期望交付时间，中韩日产字幕会在一到两个工作日内回复排期与报价。急件请在留言中注明，我们会优先评估加急通道。</p>
+        </div>
+        <form id="subscribeForm" novalidate>
+          <input type="email" id="emailInput" placeholder="你的邮箱，用于接收排期回复" aria-label="邮箱">
+          <button class="btn accent" type="submit">提交需求</button>
+          <div class="form-note" id="formNote"></div>
+        </form>
+      </div>
+
+      <div style="margin-top:26px;display:flex;gap:12px;flex-wrap:wrap;">
+        <button class="btn ghost" type="button" id="openReport">举报不实信息</button>
+        <button class="btn ghost" type="button" id="copyLink">复制本页链接</button>
+        <button class="btn ghost" type="button" id="shareBtn">分享给同行</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <h4>中韩日产字幕</h4>
+        <p style="font-size:.9rem;color:#a9c5d6;margin-bottom:.8em;">中韩双语字幕制作与影视字幕翻译工作室，专注翻译、时间轴、审校与压制全流程。</p>
+        <p style="font-size:.9rem;color:#a9c5d6;">邮箱：hello@example.com</p>
+      </div>
+      <div>
+        <h4>服务</h4>
+        <ul>
+          <li><a href="#services">中韩双语字幕翻译</a></li>
+          <li><a href="#services">时间轴制作与精校</a></li>
+          <li><a href="#services">字幕审校与术语统一</a></li>
+          <li><a href="#services">竖屏短剧字幕</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>导航</h4>
+        <ul>
+          <li><a href="#works">成品案例</a></li>
+          <li><a href="#process">制作流程</a></li>
+          <li><a href="#insight">字幕观察</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#about">关于我们</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>合作</h4>
+        <ul>
+          <li><a href="#contact">提交字幕需求</a></li>
+          <li><a href="#contact">加急排期咨询</a></li>
+          <li><a href="#contact">长期剧集合作</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 中韩日产字幕 · 保留所有权利</span>
+      <span>中韩双语字幕 · 中韩字幕翻译 · 时间轴校对</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="reportMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+    <button class="close" id="reportClose" aria-label="关闭">×</button>
+    <h3 id="reportTitle">举报反馈</h3>
+    <p>如果发现页面信息与中韩日产字幕的实际服务不符，请留下说明，我们会尽快核实。</p>
+    <textarea id="reportText" placeholder="请描述问题，例如案例信息、交付周期或联系方式有误"></textarea>
+    <div style="margin-top:14px;display:flex;gap:10px;">
+      <button class="btn accent" type="button" id="reportSubmit">提交举报</button>
+      <button class="btn ghost" type="button" id="reportCancel">取消</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var burger = document.getElementById('burger');
+  var navMain = document.getElementById('navMain');
+  burger.addEventListener('click', function(){
+    var open = navMain.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navMain.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      navMain.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 标签筛选
+  var tags = document.querySelectorAll('#tagFilter .tag');
+  var works = document.querySelectorAll('#workList .work');
+  var noResult = document.getElementById('noResult');
+  var currentType = 'all';
+  var currentQuery = '';
+
+  function applyFilter(){
+    var shown = 0;
+    works.forEach(function(w){
+      var typeOk = currentType === 'all' || w.getAttribute('data-type') === currentType;
+      var title = (w.getAttribute('data-title') || '') + ' ' + w.textContent;
+      var queryOk = !currentQuery || title.toLowerCase().indexOf(currentQuery) !== -1;
+      var show = typeOk && queryOk;
+      w.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    noResult.style.display = shown ? 'none' : 'block';
+  }
+
+  tags.forEach(function(t){
+    t.addEventListener('click', function(){
+      tags.forEach(function(x){ x.classList.remove('active'); });
+      t.classList.add('active');
+      currentType = t.getAttribute('data-type');
+      applyFilter();
+    });
+  });
+
+  // 搜索前端过滤
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  function doSearch(){
+    currentQuery = searchInput.value.trim().toLowerCase();
+    applyFilter();
+    if(currentQuery){
+      showToast('已筛选包含“' + searchInput.value.trim() + '”的中韩字幕案例');
+    }
+  }
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+
+  // 点赞
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var n = parseInt(span.textContent, 10);
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      if(pressed){
+        span.textContent = n - 1;
+        btn.classList.remove('liked');
+        btn.setAttribute('aria-pressed','false');
+      }else{
+        span.textContent = n + 1;
+        btn.classList.add('liked');
+        btn.setAttribute('aria-pressed','true');
+        showToast('已收藏该中韩字幕案例');
+      }
+    });
+  });
+
+  // FAQ 展开折叠
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      q.parentElement.classList.toggle('open');
+    });
+  });
+
+  // 表单提交
+  var form = document.getElementById('subscribeForm');
+  var emailInput = document.getElementById('emailInput');
+  var formNote = document.getElementById('formNote');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = emailInput.value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){
+      formNote.textContent = '请填写有效的邮箱地址，方便我们回复排期。';
+      formNote.style.color = '#ffd9c7';
+      return;
+    }
+    formNote.textContent = '已收到你的中韩字幕需求，我们会在两个工作日内回复。';
+    formNote.style.color = '#d4f2e3';
+    emailInput.value = '';
+    showToast('需求已提交，感谢联系中韩日产字幕');
+  });
+
+  // 复制链接
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  // 分享提示
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    showToast('已生成分享提示，把本页链接发给同行即可');
+  });
+
+  // 举报弹窗
+  var mask = document.getElementById('reportMask');
+  function openMask(){ mask.classList.add('show'); }
+  function closeMask(){ mask.classList.remove('show'); }
+  document.getElementById('openReport').addEventListener('click', openMask);
+  document.getElementById('reportClose').addEventListener('click', closeMask);
+  document.getElementById('reportCancel').addEventListener('click', closeMask);
+  mask.addEventListener('click', function(e){ if(e.target === mask) closeMask(); });
+  document.getElementById('reportSubmit').addEventListener('click', function(){
+    var txt = document.getElementById('reportText').value.trim();
+    if(!txt){
+      showToast('请先填写举报说明');
+      return;
+    }
+    closeMask();
+    document.getElementById('reportText').value = '';
+    showToast('举报已提交，感谢你的反馈');
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 400){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top:0, behavior:'smooth' });
+  });
+
+  // 导航 active 状态
+  var navLinks = document.querySelectorAll('nav.main a');
+  navLinks.forEach(function(a){
+    a.addEventListener('click', function(){
+      navLinks.forEach(function(x){ x.classList.remove('active'); });
+      a.classList.add('active');
+    });
+  });
+})();
+</script>
+</body>
+</html>
